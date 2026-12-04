@@ -99,11 +99,11 @@ Some light specs:
   4. Many of the fields contain HTML text as values. Feel free to just return the raw values, or decode the HTML into a data
   structure of your choice
 
-To sum this up, requesting `GET /manifests/83051d90-c616-012f-15c7-58d385a7bc34/metadata-field/collections` should return
+To sum this up, requesting `GET /manifests/83051d90-c616-012f-15c7-58d385a7bc34/metadata-field/collection` should return
 something like:
 ```
 {
-  "metadata-field": "collections",
+  "metadata-field": "collection",
   "metadata-value": [
     "<span><a href='https://digitalcollections.nypl.org/collections/6681fc20-c52b-012f-4eb1-58d385a7bc34'>New York World's Fair 1939 and 1940 Incorporated records, [microform]</a></span>",
     "<span><a href='https://digitalcollections.nypl.org/collections/6681fc20-c52b-012f-4eb1-58d385a7bc34?filters=%5Bsubcollection%3Db2d3e990-040b-013d-dd85-0242ac110004%5D'>I. Central Files</a></span>",
